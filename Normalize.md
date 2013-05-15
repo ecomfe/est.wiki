@@ -10,7 +10,7 @@ normalize 的目的是处理浏览器默认样式的细微差异，使其尽量�
 
 ### 浏览器默认样式
 * [Internet Explorer User Agent Style Sheets](http://www.iecss.com/)
-* [Firefox 默认样式](resource://gre-resources/html.css)（用 Firefox 打开）
+* <a href="resource://gre-resources/html.css">Firefox 默认样式</a>（用 Firefox 打开）
 * [WebKit 默认样式](http://trac.webkit.org/browser/trunk/Source/WebCore/css/html.css)
 
 ### 其它资料
