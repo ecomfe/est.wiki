@@ -11,11 +11,9 @@ normalize 的目的是处理浏览器默认样式的细微差异，使其尽量�
 ### 浏览器默认样式
 * [Internet Explorer User Agent Style Sheets](http://www.iecss.com/)
 * Firefox 默认样式：（用 Firefox 打开）
-
-    `resource://gre-resources/html.css`
-    `resource://gre-resources/ua.css`
-    `resource://gre-resources/forms.css`
-
+    * `resource://gre-resources/html.css`
+    * `resource://gre-resources/ua.css`
+    * `resource://gre-resources/forms.css`
 * [WebKit 默认样式](http://trac.webkit.org/browser/trunk/Source/WebCore/css/html.css)
 
 ### 其它资料
