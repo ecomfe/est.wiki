@@ -59,7 +59,7 @@
 .box-sizing(@sizing)
 ```
 
-#### 示例
+##### 示例
 ```less
 .box {
   .box-sizing(border-box);
@@ -99,7 +99,7 @@
 * `@radius-x`、`@radius-y`分别为水平和垂直方向的弧度；
 * `@radius`默认值为`@default-border-radius`。
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .border-radius(5px);
@@ -132,7 +132,7 @@
 ```
 * `@shadow`默认值为`@default-box-shadow`。
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .box-shadow(0 0 5px rgba(0, 0, 0, 0.5));
@@ -153,7 +153,7 @@
 * [CSS Transitions](http://dev.w3.org/csswg/css-transitions/#the-transition-shorthand-property-)
 * [transition - CSS|MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/transition)
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .transition(background-color 1s linear);
@@ -171,7 +171,7 @@
 .transition-property(@property, ...)
 ```
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .transition-property(background-color);
@@ -189,7 +189,7 @@
 .transition-duration(@duration, ...)
 ```
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .transition-duration(1s);
@@ -207,7 +207,7 @@
 .transition-timing-function(@timing-function, ...)
 ```
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .transition-timing-function(linear);
@@ -225,7 +225,7 @@
 .transition-delay(@delay, ...)
 ```
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .transition-delay(0);
@@ -246,7 +246,7 @@
 * [CSS Transforms](http://dev.w3.org/csswg/css-transforms/#transform-property)
 * [transform - CSS|MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .transform(matrix(1.0, 2.0, 3.0, 4.0, 5.0, 6.0));
@@ -315,7 +315,7 @@
 .background-clip(@clip, ...)
 ```
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .background-clip: content-box;
@@ -333,7 +333,7 @@
 .background-size(@size, ...)
 ```
 
-#### 示例
+##### 示例
 ```less
 .box-1 {
   .background-size: cover;
@@ -387,7 +387,7 @@
 * 页头的`z-index`默认为`@header-z-index`；
 * `est-header`、`est-body`为布局保留类名。
 
-#### 示例
+##### 示例
 ```html
 <body>
   <div class="est-header"></div>
@@ -413,7 +413,7 @@ body {
 * 页脚的`z-index`默认为`@footer-z-index`；
 * `est-body`、`est-footer`为布局保留类名。
 
-#### 示例
+##### 示例
 ```html
 <body>
   <div class="est-body"></div>
@@ -439,7 +439,7 @@ body {
 * `est-body`、`est-footer`为布局保留类名；
 * 不能与其他布局混用。
 
-#### 示例
+##### 示例
 ```html
 <body>
   <div class="est-body">
@@ -473,7 +473,7 @@ body {
 .est-layout-page(@width)
 ```
 
-#### 示例
+##### 示例
 ```html
 <body>
   <div class="page"></div>
@@ -500,7 +500,7 @@ body {
 * 当有两个侧边栏时，`@primary-width`为左侧宽度，`@secondary-width`为左侧宽度；
 * `est-sidebar`、`est-sidebar-primary`、`est-sidebar-secondary`为布局保留类名。
 
-#### 示例（左侧边栏）
+##### 示例（左侧边栏）
 ```html
 <body>
   <div class="est-main"></div>
@@ -518,7 +518,7 @@ body {
 ```
 
 
-#### 示例（双侧边栏）
+##### 示例（双侧边栏）
 ```html
 <body>
   <div class="est-main"></div>
@@ -547,7 +547,7 @@ body {
 * 遮罩层的`z-index`默认值为`@modal-z-index`；
 * `est-popup`为布局保留的类名。
 
-#### 示例
+##### 示例
 ```html
 <body>
   <div>Content</div>
