@@ -306,7 +306,7 @@
 #### `.rotateY()`
 #### `.rotateZ()`
 
-单个变换函数的快捷方法，参数写法见[`.transform()`](api-documentation#transform)相关内容。
+单个变换函数的快捷方法，参数写法见[`.transform()`](API-Documentation#transform)相关内容。
 
 #### `.background-clip`
 
