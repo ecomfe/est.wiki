@@ -6,8 +6,14 @@ EDP 自带的 Less 版本为 `1.7.5`，我们需要自己引入。
 首先，在项目目录下安装 Less 2.0.0 以上版本及 `less-plugin-est`。假设要引入最新版，可以使用：
 
 ```bash
-npm i less@latest
-npm i less-plugin-est@latest
+npm i less
+npm i less-plugin-est
+```
+
+因为 est 从 `2.0.0` 版本以后建议采用 Autoprefixer 处理浏览器前缀相关的兼容性问题，所以如果要以 Less 插件方式使用 Autoprefixer，还需要运行：
+
+```
+npm i less-plugin-autoprefix
 ```
 
 ## edp-webserver
@@ -17,12 +23,20 @@ npm i less-plugin-est@latest
 ```js
 exports.less = require('less');
 var Est = require('less-plugin-est');
+var Autoprefixer = require('less-plugin-autoprefix');
 var lessOptions = {
-    plugins: [new Est()]
+    plugins: [
+        new Est(),
+        new Autoprefixer({
+            browsers: '>1%'
+        })
+    ]
 };
 ```
 
-为 `autocss` 和 `less` 这两个 handler 分别增加配置：
+其中 Autoprefixer 是可选的，配置参数为需要兼容的浏览器查询条件，具体写法可参考 [Browserslist](https://github.com/ai/browserslist)。
+
+然后为 `autocss` 和 `less` 这两个 handler 分别增加配置：
 
 ```js
 autocss({less: lessOptions})
@@ -37,8 +51,14 @@ less(lessOptions)
 
 ```js
 var Est = require('less-plugin-est');
+var Autoprefixer = require('less-plugin-autoprefix');
 var lessOptions = {
-    plugins: [new Est()]
+    plugins: [
+        new Est(),
+        new Autoprefixer({
+            browsers: '>1%'
+        })
+    ]
 };
 ```
 
