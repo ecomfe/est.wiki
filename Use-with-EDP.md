@@ -25,7 +25,7 @@ var lessOptions = {
     plugins: [
         new Est(),
         new Autoprefixer({
-            browsers: '>1%'
+            browsers: 'last 2 versions, ie >= 9'
         })
     ]
 };
@@ -53,7 +53,7 @@ var lessOptions = {
     plugins: [
         new Est(),
         new Autoprefixer({
-            browsers: '>1%'
+            browsers: 'last 2 versions, ie >= 9'
         })
     ]
 };
